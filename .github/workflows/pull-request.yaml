@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   lint-build:
-    runs-on: ubuntu-latest
+    runs-on: fireactions-c2-m4
 
     steps:
       - uses: actions/checkout@v4
